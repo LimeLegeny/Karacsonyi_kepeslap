@@ -1,0 +1,61 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    overflow-x: hidden;
+    background: radial-gradient(ellipse at top, #3c1109 0%, #160900 65%);
+}
+
+h1 {
+    font-size: 30px;
+    color: red;
+    text-align: center;
+    padding-top: 20px;
+}
+
+.karacsonyfa {
+    margin: auto;
+}
+
+.fenyo {
+    width: 0px;
+    height: 0px;
+    border-left: 60px solid transparent;
+    border-right: 60px solid transparent;
+    border-bottom: 120px solid rgb(0, 175, 0);
+    animation: animation 3s infinite;
+    margin: auto;
+    transform: translateY(120px);
+}
+
+.fenyo2 {
+    width: 0px;
+    height: 0px;
+    border-left: 130px solid transparent;
+    border-right: 130px solid transparent;
+    border-bottom: 170px solid #007f00;
+    animation: animation 3s infinite;
+    margin: auto;
+    transform: translateY(80px);
+}
+
+.fenyo3 {
+    width: 0px;
+    height: 0px;
+    border-left: 190px solid transparent;
+    border-right: 190px solid transparent;
+    border-bottom: 200px solid #005300;
+    animation: animation 3s infinite;
+    margin: auto;
+}
+
+.torzs {
+    background:linear-gradient(to right, #641d1d, #d44848, #641d1d);
+    width: 35px;
+    height: 50px;
+    margin: auto;
+}
